@@ -1,0 +1,47 @@
+document_id,entity,gold_answer,pred_MultinomialNB,pred_LogisticRegression,pred_LinearSVC,pred_DeepSeek_like
+ru-1003,Евросоюза,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1003,Рейтер,ORG-Reuters,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-1004,Евросоюзом,ORG-European-Union,PER-Boris-Johnson,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1006,Захаровой,PER-Maria-Zaharova,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-10,Мишелю Барнье,PER-Michel-Barnier,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-1006,Захарова,PER-Maria-Zaharova,PER-Boris-Johnson,PER-Boris-Johnson,PER-Maria-Zaharova,PER-Maria-Zaharova
+ru-1002,Тереза Мей,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May
+ru-1003,Даунинг-Стрит,LOC-Downing-Street,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-10,Европой,LOC-Europe,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-10,Европа,LOC-Europe,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-10,Европы,LOC-Europe,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-10,Джонсона,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-10,Брюсселю,GPE-Brussles,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-10,лейбористы,ORG-Labour-Party-UK,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-1000,Дэвид Дэвис,PER-David-Davis,PER-David-Davis,PER-David-Davis,PER-David-Davis,PER-David-Davis
+ru-1001,Мэй,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May
+ru-1006,Борис Джонсон,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-1011,Терезу Мэй,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May
+ru-1001,ЕС,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1004,ЕС,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1002,Дэвид Дэвис,PER-David-Davis,PER-David-Davis,PER-David-Davis,PER-David-Davis,PER-David-Davis
+ru-1011,Бориса Джонсона,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-10,Себастьян Курц,PER-Sebastian-Kurz,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-1001,Евросоюза,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1000,Стив Бейкер,PER-Steve-Baker,PER-Boris-Johnson,PER-Boris-Johnson,PER-Steve-Baker,PER-Steve-Baker
+ru-10,Мэй,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May
+ru-10,Лондоне,GPE-London,PER-Boris-Johnson,PER-Boris-Johnson,GPE-London,GPE-London
+ru-1011,ЕС,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1011,Тереза Мэй,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May,PER-Theresa-May
+ru-10,брекзит,EVT-Brexit,EVT-Brexit,EVT-Brexit,EVT-Brexit,EVT-Brexit
+ru-1006,Джонсона,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-1004,Дэвид Дэвис,PER-David-Davis,PER-David-Davis,PER-David-Davis,PER-David-Davis,PER-David-Davis
+ru-1001,МИД Британии,ORG-Foreign-Office,GPE-Great-Britain,GPE-Great-Britain,ORG-Foreign-Office,ORG-Foreign-Office
+ru-10,Консервативной партии,ORG-Conservative-and-Unionist-Party-UK,PER-Boris-Johnson,PER-Boris-Johnson,ORG-Conservative-and-Unionist-Party-UK,ORG-Conservative-and-Unionist-Party-UK
+ru-1000,The Guardian,PRO-The-Guardian,PER-Boris-Johnson,PRO-The-Guardian,PRO-The-Guardian,PRO-The-Guardian
+ru-1002,ЕС,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-10,Джонсон,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-1011,Палате общин,ORG-House-of-Commons,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-1011,Евросоюза,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union,ORG-European-Union
+ru-1011,Джонсоном,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-10,Лондону,GPE-London,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
+ru-1001,Джонсона,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-1017,Бориса Джонсона,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-1011,Джонсона,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson,PER-Boris-Johnson
+ru-10,Британии,GPE-Great-Britain,GPE-Great-Britain,GPE-Great-Britain,GPE-Great-Britain,GPE-Great-Britain
+ru-10,Северную Ирландию,GPE-Northern-Ireland,PER-Boris-Johnson,PER-Boris-Johnson,GPE-Great-Britain,GPE-Great-Britain
